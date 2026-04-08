@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade | Josi Fraga Conceito</title>
+    <meta name="description" content="Política de Privacidade da Josi Fraga Conceito Ltda. Saiba como tratamos seus dados pessoais conforme a LGPD.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --charcoal: #1c1c1c;
+            --warm-black: #2a2624;
+            --cream: #f6f1eb;
+            --cream-dark: #ede5db;
+            --gold: #b8956a;
+            --gold-light: #d4b896;
+            --gold-dark: #96754a;
+            --text-dark: #2a2624;
+            --text-mid: #6b635c;
+            --text-light: #9a928a;
+            --white: #ffffff;
+            --font-display: 'Cormorant Garamond', Georgia, serif;
+            --font-body: 'Outfit', system-ui, sans-serif;
+        }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body {
+            font-family: var(--font-body);
+            color: var(--text-dark);
+            background: var(--cream);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Nav */
+        nav {
+            background: rgba(246, 241, 235, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(184, 149, 106, 0.15);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        .nav-logo {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: var(--text-dark);
+            text-decoration: none;
+        }
+        .nav-logo span { color: var(--gold); }
+        .nav-back {
+            font-size: 0.82rem;
+            color: var(--gold);
+            text-decoration: none;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: color 0.3s;
+        }
+        .nav-back:hover { color: var(--gold-dark); }
+
+        /* Header */
+        .page-header {
+            background: var(--white);
+            padding: 5rem 0 4rem;
+            text-align: center;
+            border-bottom: 1px solid rgba(184, 149, 106, 0.1);
+        }
+        .page-header h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 300;
+            margin-bottom: 0.75rem;
+        }
+        .page-header h1 em { font-style: italic; color: var(--gold-dark); }
+        .page-header p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* Content */
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 4rem 2rem 6rem;
+        }
+        .content h2 {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            font-weight: 400;
+            color: var(--text-dark);
+            margin: 3rem 0 1rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(184, 149, 106, 0.15);
+        }
+        .content h2:first-of-type { border-top: none; padding-top: 0; margin-top: 0; }
+        .content h3 {
+            font-family: var(--font-display);
+            font-size: 1.3rem;
+            font-weight: 500;
+            color: var(--text-dark);
+            margin: 2rem 0 0.75rem;
+        }
+        .content p {
+            font-size: 0.95rem;
+            line-height: 1.85;
+            color: var(--text-mid);
+            margin-bottom: 1rem;
+        }
+        .content ul, .content ol {
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .content li {
+            font-size: 0.95rem;
+            line-height: 1.85;
+            color: var(--text-mid);
+            margin-bottom: 0.5rem;
+        }
+        .content strong { color: var(--text-dark); font-weight: 500; }
+        .content a { color: var(--gold-dark); text-decoration: underline; text-underline-offset: 2px; }
+
+        .highlight-box {
+            background: var(--white);
+            border-left: 3px solid var(--gold);
+            padding: 1.5rem 2rem;
+            margin: 2rem 0;
+            border-radius: 0 4px 4px 0;
+        }
+        .highlight-box p { margin-bottom: 0; }
+
+        /* Footer */
+        footer {
+            background: #1a1816;
+            padding: 2.5rem 0;
+            text-align: center;
+        }
+        footer p {
+            font-size: 0.78rem;
+            color: rgba(246, 241, 235, 0.3);
+        }
+        footer a {
+            color: rgba(246, 241, 235, 0.45);
+            text-decoration: none;
+        }
+        footer a:hover { color: var(--gold-light); }
+
+        @media (max-width: 600px) {
+            .content { padding: 2.5rem 1.25rem 4rem; }
+            .page-header { padding: 3rem 1.25rem 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">Josi Fraga <span>Conceito</span></a>
+            <a href="index.html" class="nav-back">&larr; Voltar ao site</a>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>Política de <em>Privacidade</em></h1>
+        <p>Última atualização: Abril de 2025</p>
+    </header>
+
+    <main class="content">
+        <h2>1. Introdução</h2>
+        <p>A <strong>Josi Fraga Conceito Ltda</strong> ("Josi Fraga Conceito em Modas"), pessoa jurídica de direito privado, inscrita no CNPJ sob o nº <strong>43.728.987/0001-78</strong>, com sede na Rua Paraíba, 1441, Salas 502/504, Savassi, Belo Horizonte — MG, CEP 30130-141, atuante no comércio varejista de artigos do vestuário e acessórios, é a controladora dos dados pessoais coletados por meio deste site e de seus canais de comunicação.</p>
+        <p>Esta Política de Privacidade tem por finalidade demonstrar o compromisso da Josi Fraga Conceito em Modas com a privacidade e a proteção dos dados pessoais dos usuários e clientes, estabelecendo as regras sobre a coleta, registro, armazenamento, uso, compartilhamento e eliminação dos dados pessoais, em conformidade com a <strong>Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 — LGPD)</strong> e demais legislações aplicáveis.</p>
+
+        <h2>2. Dados Pessoais Coletados</h2>
+        <p>Coletamos os seguintes dados pessoais, conforme a finalidade e a base legal aplicável:</p>
+        <ul>
+            <li><strong>Dados de identificação:</strong> nome completo, e-mail, telefone/WhatsApp;</li>
+            <li><strong>Dados de comunicação:</strong> conteúdo das mensagens enviadas por formulários do site, WhatsApp, e-mail ou outros canais;</li>
+            <li><strong>Dados de navegação:</strong> endereço IP, tipo de navegador, páginas acessadas, tempo de permanência e cookies;</li>
+            <li><strong>Dados fornecidos voluntariamente:</strong> quaisquer informações que o usuário opte por compartilhar em interações conosco.</li>
+        </ul>
+
+        <h2>3. Finalidades do Tratamento</h2>
+        <p>Os dados pessoais são tratados para as seguintes finalidades:</p>
+        <ul>
+            <li>Responder solicitações e pedidos de informação sobre produtos;</li>
+            <li>Processar pedidos, vendas e atendimento ao cliente;</li>
+            <li>Enviar comunicações sobre novidades, lançamentos, promoções e conteúdos de moda;</li>
+            <li><strong>Enviar mensagens via WhatsApp</strong>, incluindo comunicações comerciais, informativas, catálogos de produtos e ofertas exclusivas;</li>
+            <li>Realizar análises estatísticas e melhorias do site e da experiência de compra;</li>
+            <li>Cumprir obrigações legais e regulatórias.</li>
+        </ul>
+
+        <h2>4. Comunicação via WhatsApp</h2>
+        <div class="highlight-box">
+            <p>Ao fornecer seu número de telefone e concordar com esta Política de Privacidade, você <strong>autoriza expressamente</strong> a Josi Fraga Conceito Ltda a enviar mensagens pelo aplicativo WhatsApp, incluindo, mas não se limitando a: confirmações de atendimento, informações sobre serviços, comunicações comerciais, conteúdos informativos e mensagens de relacionamento.</p>
+        </div>
+
+        <h3>4.1. Opt-in (Consentimento)</h3>
+        <p>O envio de mensagens via WhatsApp só será realizado mediante consentimento prévio e expresso do titular dos dados, coletado por meio de:</p>
+        <ul>
+            <li>Formulário de contato deste site, com caixa de seleção (checkbox) específica;</li>
+            <li>Solicitação direta do usuário via WhatsApp;</li>
+            <li>Cadastro em eventos, promoções ou ações realizadas pela empresa.</li>
+        </ul>
+
+        <h3>4.2. Opt-out (Descadastramento)</h3>
+        <p>O titular pode, a qualquer momento, solicitar a interrupção do envio de mensagens via WhatsApp por meio de:</p>
+        <ul>
+            <li>Envio da palavra <strong>"SAIR"</strong> para o número (31) 99905-8502;</li>
+            <li>Solicitação por e-mail para <strong>contato@josifragaconceito.com.br</strong>;</li>
+            <li>Contato direto por qualquer canal disponível neste site.</li>
+        </ul>
+        <p>A solicitação será atendida no prazo máximo de <strong>48 horas úteis</strong>.</p>
+
+        <h2>5. Base Legal</h2>
+        <p>O tratamento dos dados pessoais é realizado com fundamento nas seguintes bases legais previstas na LGPD:</p>
+        <ul>
+            <li><strong>Consentimento do titular</strong> (Art. 7º, I) — para envio de comunicações por WhatsApp e e-mail;</li>
+            <li><strong>Execução de contrato</strong> (Art. 7º, V) — para prestação de serviços contratados;</li>
+            <li><strong>Legítimo interesse</strong> (Art. 7º, IX) — para análises internas e melhorias de serviço;</li>
+            <li><strong>Cumprimento de obrigação legal</strong> (Art. 7º, II) — para atendimento de exigências legais e regulatórias.</li>
+        </ul>
+
+        <h2>6. Compartilhamento de Dados</h2>
+        <p>Os dados pessoais poderão ser compartilhados com:</p>
+        <ul>
+            <li><strong>Plataformas de comunicação:</strong> WhatsApp (Meta Platforms, Inc.) para envio de mensagens;</li>
+            <li><strong>Prestadores de serviços:</strong> empresas que auxiliam na operação do site, hospedagem e análise de dados, sempre mediante acordos de confidencialidade;</li>
+            <li><strong>Autoridades competentes:</strong> quando exigido por lei ou ordem judicial.</li>
+        </ul>
+        <p>Não comercializamos, alugamos ou vendemos dados pessoais a terceiros.</p>
+
+        <h2>7. Armazenamento e Segurança</h2>
+        <p>Os dados pessoais são armazenados em ambiente seguro, com medidas técnicas e administrativas adequadas para proteger contra acesso não autorizado, destruição, perda, alteração ou qualquer forma de tratamento inadequado.</p>
+        <p>Os dados serão mantidos pelo período necessário ao cumprimento das finalidades para as quais foram coletados, observadas as obrigações legais de retenção.</p>
+
+        <h2>8. Direitos do Titular</h2>
+        <p>Em conformidade com a LGPD, o titular dos dados pessoais tem direito a:</p>
+        <ul>
+            <li>Confirmar a existência de tratamento de dados;</li>
+            <li>Acessar seus dados pessoais;</li>
+            <li>Corrigir dados incompletos, inexatos ou desatualizados;</li>
+            <li>Solicitar a anonimização, bloqueio ou eliminação de dados desnecessários;</li>
+            <li>Solicitar a portabilidade dos dados;</li>
+            <li>Solicitar a eliminação dos dados tratados com base no consentimento;</li>
+            <li>Obter informações sobre compartilhamento de dados;</li>
+            <li>Revogar o consentimento a qualquer momento.</li>
+        </ul>
+        <p>Para exercer qualquer direito, entre em contato pelo e-mail <strong>contato@josifragaconceito.com.br</strong> ou pelo telefone <strong>(31) 99905-8502</strong>.</p>
+
+        <h2>9. Cookies</h2>
+        <p>Este site pode utilizar cookies e tecnologias similares para melhorar a experiência de navegação. Os cookies coletam informações de forma anônima e permitem personalizar o conteúdo exibido. O usuário pode configurar seu navegador para recusar cookies, embora isso possa afetar funcionalidades do site.</p>
+
+        <h2>10. Alterações nesta Política</h2>
+        <p>Esta Política de Privacidade pode ser atualizada periodicamente. Quaisquer alterações serão publicadas nesta página com a data de atualização revisada. Recomendamos a consulta periódica deste documento.</p>
+
+        <h2>11. Contato</h2>
+        <p>Em caso de dúvidas sobre esta Política de Privacidade ou sobre o tratamento de dados pessoais, entre em contato:</p>
+        <div class="highlight-box">
+            <p><strong>Josi Fraga Conceito Ltda</strong><br>
+            CNPJ: 43.728.987/0001-78<br>
+            Rua Paraíba, 1441 — Salas 502/504, Savassi<br>
+            Belo Horizonte — MG, CEP 30130-141<br>
+            Telefone: (31) 99905-8502<br>
+            E-mail: contato@josifragaconceito.com.br</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Josi Fraga Conceito Ltda — CNPJ: 43.728.987/0001-78 | <a href="index.html">Voltar ao site</a> | <a href="termos-uso.html">Termos de Uso</a></p>
+    </footer>
+</body>
+</html>

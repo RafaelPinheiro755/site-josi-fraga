@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termos de Uso | Josi Fraga Conceito</title>
+    <meta name="description" content="Termos de Uso da Josi Fraga Conceito Ltda. Condições gerais para utilização do site e dos serviços.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --charcoal: #1c1c1c;
+            --warm-black: #2a2624;
+            --cream: #f6f1eb;
+            --cream-dark: #ede5db;
+            --gold: #b8956a;
+            --gold-light: #d4b896;
+            --gold-dark: #96754a;
+            --text-dark: #2a2624;
+            --text-mid: #6b635c;
+            --text-light: #9a928a;
+            --white: #ffffff;
+            --font-display: 'Cormorant Garamond', Georgia, serif;
+            --font-body: 'Outfit', system-ui, sans-serif;
+        }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body {
+            font-family: var(--font-body);
+            color: var(--text-dark);
+            background: var(--cream);
+            -webkit-font-smoothing: antialiased;
+        }
+        nav {
+            background: rgba(246, 241, 235, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(184, 149, 106, 0.15);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        .nav-logo {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: var(--text-dark);
+            text-decoration: none;
+        }
+        .nav-logo span { color: var(--gold); }
+        .nav-back {
+            font-size: 0.82rem;
+            color: var(--gold);
+            text-decoration: none;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: color 0.3s;
+        }
+        .nav-back:hover { color: var(--gold-dark); }
+
+        .page-header {
+            background: var(--white);
+            padding: 5rem 0 4rem;
+            text-align: center;
+            border-bottom: 1px solid rgba(184, 149, 106, 0.1);
+        }
+        .page-header h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 300;
+            margin-bottom: 0.75rem;
+        }
+        .page-header h1 em { font-style: italic; color: var(--gold-dark); }
+        .page-header p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 4rem 2rem 6rem;
+        }
+        .content h2 {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            font-weight: 400;
+            color: var(--text-dark);
+            margin: 3rem 0 1rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(184, 149, 106, 0.15);
+        }
+        .content h2:first-of-type { border-top: none; padding-top: 0; margin-top: 0; }
+        .content p {
+            font-size: 0.95rem;
+            line-height: 1.85;
+            color: var(--text-mid);
+            margin-bottom: 1rem;
+        }
+        .content ul, .content ol {
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .content li {
+            font-size: 0.95rem;
+            line-height: 1.85;
+            color: var(--text-mid);
+            margin-bottom: 0.5rem;
+        }
+        .content strong { color: var(--text-dark); font-weight: 500; }
+        .content a { color: var(--gold-dark); text-decoration: underline; text-underline-offset: 2px; }
+
+        .highlight-box {
+            background: var(--white);
+            border-left: 3px solid var(--gold);
+            padding: 1.5rem 2rem;
+            margin: 2rem 0;
+            border-radius: 0 4px 4px 0;
+        }
+        .highlight-box p { margin-bottom: 0; }
+
+        footer {
+            background: #1a1816;
+            padding: 2.5rem 0;
+            text-align: center;
+        }
+        footer p {
+            font-size: 0.78rem;
+            color: rgba(246, 241, 235, 0.3);
+        }
+        footer a {
+            color: rgba(246, 241, 235, 0.45);
+            text-decoration: none;
+        }
+        footer a:hover { color: var(--gold-light); }
+
+        @media (max-width: 600px) {
+            .content { padding: 2.5rem 1.25rem 4rem; }
+            .page-header { padding: 3rem 1.25rem 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">Josi Fraga <span>Conceito</span></a>
+            <a href="index.html" class="nav-back">&larr; Voltar ao site</a>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>Termos de <em>Uso</em></h1>
+        <p>Última atualização: Abril de 2025</p>
+    </header>
+
+    <main class="content">
+        <h2>1. Aceitação dos Termos</h2>
+        <p>Ao acessar e utilizar o site da <strong>Josi Fraga Conceito Ltda</strong> ("Empresa"), inscrita no CNPJ sob o nº <strong>43.728.987/0001-78</strong>, com sede na Rua Paraíba, 1441, Salas 502/504, Savassi, Belo Horizonte — MG, CEP 30130-141, o usuário declara ter lido, compreendido e aceito integralmente os presentes Termos de Uso.</p>
+        <p>Caso não concorde com qualquer disposição, o usuário deve cessar imediatamente a utilização do site.</p>
+
+        <h2>2. Descrição dos Serviços</h2>
+        <p>A Josi Fraga Conceito em Modas atua no comércio varejista de artigos do vestuário e acessórios, oferecendo produtos e serviços que incluem, mas não se limitam a:</p>
+        <ul>
+            <li>Venda de roupas femininas, acessórios e complementos de moda;</li>
+            <li>Curadoria e consultoria de estilo personalizada;</li>
+            <li>Divulgação de coleções, lançamentos e promoções;</li>
+            <li>Atendimento e vendas via canais digitais, incluindo WhatsApp e Instagram.</li>
+        </ul>
+        <p>As condições comerciais de compra (preço, prazo de entrega, troca e devolução) serão informadas no momento da venda e prevalecerão sobre os presentes Termos em caso de conflito.</p>
+
+        <h2>3. Uso do Site</h2>
+        <p>O usuário compromete-se a utilizar o site de forma ética e em conformidade com a legislação brasileira vigente, sendo vedado:</p>
+        <ul>
+            <li>Utilizar o site para fins ilícitos ou que contrariem a ordem pública e os bons costumes;</li>
+            <li>Tentar acessar áreas restritas do site de forma não autorizada;</li>
+            <li>Reproduzir, copiar, distribuir ou modificar qualquer conteúdo sem autorização prévia e expressa;</li>
+            <li>Transmitir vírus, malware ou qualquer código de natureza destrutiva;</li>
+            <li>Utilizar mecanismos automatizados para coleta de dados do site.</li>
+        </ul>
+
+        <h2>4. Comunicação via WhatsApp</h2>
+        <div class="highlight-box">
+            <p>A Josi Fraga Conceito utiliza o WhatsApp como canal oficial de comunicação com clientes e interessados. O envio de mensagens respeita integralmente a <a href="politica-privacidade.html">Política de Privacidade</a> e a LGPD.</p>
+        </div>
+        <p>Ao fornecer seu número de telefone e consentir com o recebimento de mensagens:</p>
+        <ul>
+            <li>O usuário autoriza o envio de mensagens de natureza informativa, comercial e de relacionamento;</li>
+            <li>O usuário pode revogar este consentimento a qualquer momento enviando <strong>"SAIR"</strong> para o número (31) 99905-8502;</li>
+            <li>A Empresa se compromete a não enviar mensagens com conteúdo abusivo, enganoso ou que viole a legislação vigente;</li>
+            <li>A frequência de envio respeitará limites razoáveis, priorizando a relevância do conteúdo para o destinatário.</li>
+        </ul>
+
+        <h2>5. Propriedade Intelectual</h2>
+        <p>Todo o conteúdo presente no site — incluindo, mas não se limitando a textos, imagens, logotipos, ícones, gráficos, layouts e código-fonte — é de propriedade exclusiva da Josi Fraga Conceito Ltda ou de seus licenciantes, sendo protegido pelas leis brasileiras de propriedade intelectual e direitos autorais.</p>
+        <p>A reprodução, distribuição, transmissão ou modificação de qualquer conteúdo sem autorização prévia por escrito é expressamente proibida e sujeita às sanções legais cabíveis.</p>
+
+        <h2>6. Isenção e Limitação de Responsabilidade</h2>
+        <p>A Josi Fraga Conceito não se responsabiliza por:</p>
+        <ul>
+            <li>Interrupções ou indisponibilidade do site decorrentes de fatores técnicos, manutenção ou eventos de força maior;</li>
+            <li>Danos causados por uso indevido do site pelo usuário;</li>
+            <li>Conteúdo de sites de terceiros acessados por meio de links disponibilizados neste site;</li>
+            <li>Perda de dados decorrente de falhas técnicas alheias ao controle da Empresa.</li>
+        </ul>
+        <p>O site é disponibilizado "como está" (<em>as is</em>), sem garantias expressas ou implícitas de adequação a finalidades específicas.</p>
+
+        <h2>7. Proteção de Dados</h2>
+        <p>O tratamento de dados pessoais é regido pela <a href="politica-privacidade.html">Política de Privacidade</a>, que constitui parte integrante destes Termos de Uso. Ao utilizar o site, o usuário declara ter tomado conhecimento da Política de Privacidade.</p>
+
+        <h2>8. Modificações</h2>
+        <p>A Josi Fraga Conceito reserva-se o direito de modificar estes Termos de Uso a qualquer momento, sem aviso prévio. As alterações entram em vigor a partir de sua publicação nesta página. O uso continuado do site após alterações constitui aceitação dos novos termos.</p>
+        <p>Recomendamos a consulta periódica deste documento.</p>
+
+        <h2>9. Legislação Aplicável e Foro</h2>
+        <p>Estes Termos de Uso são regidos pelas leis da República Federativa do Brasil. Fica eleito o foro da Comarca de <strong>Belo Horizonte — MG</strong> para dirimir quaisquer litígios decorrentes destes Termos, com renúncia expressa a qualquer outro, por mais privilegiado que seja.</p>
+
+        <h2>10. Contato</h2>
+        <p>Para dúvidas, sugestões ou solicitações relacionadas a estes Termos de Uso:</p>
+        <div class="highlight-box">
+            <p><strong>Josi Fraga Conceito Ltda</strong><br>
+            CNPJ: 43.728.987/0001-78<br>
+            Rua Paraíba, 1441 — Salas 502/504, Savassi<br>
+            Belo Horizonte — MG, CEP 30130-141<br>
+            Telefone: (31) 99905-8502<br>
+            E-mail: contato@josifragaconceito.com.br</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Josi Fraga Conceito Ltda — CNPJ: 43.728.987/0001-78 | <a href="index.html">Voltar ao site</a> | <a href="politica-privacidade.html">Política de Privacidade</a></p>
+    </footer>
+</body>
+</html>
